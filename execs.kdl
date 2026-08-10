@@ -1,0 +1,3 @@
+spawn-at-startup "noctalia"
+spawn-at-startup "gnome-keyring-daemon" "--start" "--components=secrets"
+spawn-sh-at-startup "/usr/lib/xdg-desktop-portal -r"

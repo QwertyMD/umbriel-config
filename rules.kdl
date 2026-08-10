@@ -1,0 +1,19 @@
+window-rule {
+    geometry-corner-radius 8
+    clip-to-geometry true
+    open-maximized false
+    open-maximized-to-edges false
+    draw-border-with-background false
+
+    //exclude app-id=r"^steam_app_"
+    opacity 0.9
+    background-effect {
+        blur true
+        xray true
+    }
+}
+
+layer-rule {
+  match namespace="^noctalia-backdrop"
+  place-within-backdrop true
+}

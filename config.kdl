@@ -1,0 +1,11 @@
+include "env.kdl"
+include "execs.kdl"
+include "general.kdl"
+include "animation.kdl"
+include "rules.kdl"
+include "noctalia.kdl"
+include "keybinds.kdl"
+
+hotkey-overlay {
+    skip-at-startup
+}
