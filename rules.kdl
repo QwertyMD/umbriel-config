@@ -1,15 +1,15 @@
 window-rule {
-    geometry-corner-radius 8
+    geometry-corner-radius 12
     clip-to-geometry true
     open-maximized false
     open-maximized-to-edges false
     draw-border-with-background false
 
     //exclude app-id=r"^steam_app_"
-    opacity 0.9
+	opacity 0.9
     background-effect {
         blur true
-        xray true
+        xray false
     }
 }
 

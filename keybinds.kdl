@@ -17,11 +17,11 @@ binds {
     Mod+W repeat=false { spawn-sh "noctalia msg panel-toggle wallpaper"; }
 
 	// Noctalia Plugins
-    Mod+Shift+W repeat=false { spawn-sh "noctalia msg panel-toggle noctalia/wallhaven:browser"; }
-    Mod+C repeat=false { spawn-sh "noctalia msg panel-toggle oldirtty/color_picker:panel"; }
-    Mod+Shift+C repeat=false { spawn-sh "noctalia msg plugin oldirtty/color_picker:service all pick"; }
-    Mod+Slash repeat=false { spawn "noctalia" "msg" "panel-toggle" "kenn/keybind-cheatsheet:cheatsheet"; }
-    Mod+Shift+V repeat=false { spawn "noctalia" "msg" "panel-toggle" "noctalia/mpvpaper:picker"; }
+    // Mod+A repeat=false { spawn-sh "noctalia msg panel-toggle alexander/mimir:chat"; }
+    Mod+C repeat=false { spawn-sh "noctalia msg panel-toggle yocraft/qrcode:panel"; }
+    Mod+S repeat=false { spawn-sh "noctalia msg panel-toggle alexander/screen-toolkit:panel"; }
+    Mod+M repeat=false { spawn-sh "noctalia msg panel-toggle elijaharch/wl-screen-mirror:controls"; }
+    Mod+Slash repeat=false { spawn-sh "noctalia msg panel-toggle kenn/keybind-cheatsheet:cheatsheet"; }
 
     // Noctalia Fn/Media Keys
     XF86AudioRaiseVolume allow-when-locked=true repeat=true { spawn-sh "noctalia msg volume-up"; }

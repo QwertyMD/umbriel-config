@@ -45,17 +45,18 @@ layout {
     focus-ring {
         off
     }
-
+    
     shadow {
         on
     }
 }
 
-prefer-no-csd
-
 blur {
-    on
+	passes 2
+	offset 4
 }
+
+prefer-no-csd
 
 recent-windows {
     off
