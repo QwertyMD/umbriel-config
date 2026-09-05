@@ -1,0 +1,10 @@
+[include]
+files = [
+  "env.toml",
+  "execs.toml",
+  "general.toml",
+  "animation.toml",
+  "rules.toml",
+  "keybinds.toml",
+  "colors.toml",
+]
