@@ -2,8 +2,6 @@
 blur = true
 blur_optimized = false
 opacity = 0.9
-default_maximize = false
-default_maximize_to_edges = false
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"
@@ -18,7 +16,6 @@ default_size = [800, 600]
 [[window_rule]]
 match.title = "^(Picture-in-Picture|Picture in picture)$"
 default_floating = true
-default_maximize = false
 default_position = { x = 20, y = 20, anchor = "bottom_right" }
 
 [[window_rule]]
