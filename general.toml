@@ -1,6 +1,7 @@
 [output.eDP-1]
 mode = "1920x1080@144"
 position = [0, 0]
+workspace_axis = "horizontal"
 
 [layout]
 gap = 10
@@ -11,7 +12,6 @@ left = 55
 right = 55
 
 [layout.scrolling]
-direction = "vertical"
 default_width_fraction = 0.9
 center_focused = true
 
@@ -32,6 +32,7 @@ offset_y = 0
 
 [input.keyboard]
 repeat_delay = 300
+numlock_toggle = true
 
 [input.touchpad]
 natural_scroll = true

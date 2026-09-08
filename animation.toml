@@ -1,0 +1,10 @@
+[animation.windows_in]
+duration_ms = 300
+shader = "/usr/share/umbriel/shaders/reveal.glsl"
+
+[animation.windows_out]
+duration_ms = 250
+shader = "/usr/share/umbriel/shaders/reveal.glsl"
+
+[animation.windows_move]
+shader = "/usr/share/umbriel/shaders/squash.glsl"
