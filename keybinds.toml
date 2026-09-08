@@ -40,34 +40,34 @@
 "Shift+Ctrl+Escape" = { action = "spawn:kitty btop", repeat = false }
 
 # Window management
-"Mod+Up" = "window-focus-up"
-"Mod+Down" = "window-focus-down"
 "Mod+Left" = "window-focus-left"
 "Mod+Right" = "window-focus-right"
-"Mod+WheelDown" = "window-focus-down"
-"Mod+WheelUp" = "window-focus-up"
+"Mod+Up" = "window-focus-up"
+"Mod+Down" = "window-focus-down"
+"Mod+WheelUp" = "window-focus-left"
+"Mod+WheelDown" = "window-focus-right"
 
-"Mod+Ctrl+Down" = "workspace-next"
 "Mod+Ctrl+Up" = "workspace-previous"
-"Mod+Ctrl+WheelDown" = "workspace-next"
+"Mod+Ctrl+Down" = "workspace-next"
 "Mod+Ctrl+WheelUp" = "workspace-previous"
+"Mod+Ctrl+WheelDown" = "workspace-next"
 
 "Mod+Shift+Left" = "column-move-left"
 "Mod+Shift+Right" = "column-move-right"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Down" = "window-move-down"
-"Mod+Shift+WheelUp" = "window-move-up"
-"Mod+Shift+WheelDown" = "window-move-down"
+"Mod+Shift+WheelUp" = "column-move-left"
+"Mod+Shift+WheelDown" = "column-move-right"
 
-"Mod+Alt+Right" = "window-modify-width:0.1"
 "Mod+Alt+Left" = "window-modify-width:-0.1"
-"Mod+Alt+WheelDown" = "window-modify-width:0.1"
+"Mod+Alt+Right" = "window-modify-width:0.1"
 "Mod+Alt+WheelUp" = "window-modify-width:-0.1"
+"Mod+Alt+WheelDown" = "window-modify-width:0.1"
 
-"Mod+Shift+Ctrl+Down" = "column-move-to-workspace-next"
 "Mod+Shift+Ctrl+Up" = "column-move-to-workspace-previous"
-"Mod+Shift+Ctrl+WheelDown" = "column-move-to-workspace-next"
+"Mod+Shift+Ctrl+Down" = "column-move-to-workspace-next"
 "Mod+Shift+Ctrl+WheelUp" = "column-move-to-workspace-previous"
+"Mod+Shift+Ctrl+WheelDown" = "column-move-to-workspace-next"
 
 "Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
 "Mod+Shift+F" = { action = "window-toggle-floating", repeat = false }
