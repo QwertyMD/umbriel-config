@@ -4,9 +4,20 @@ blur_optimized = false
 opacity = 0.9
 
 [[window_rule]]
-match.app_id = "^dev.noctalia.Noctalia$"
+match.title = "^(Open File|Select|Choose a wallpaper|Open Folder|Save As|Library|Choose Where to Download|File Operation Progress|Rename|Copy Files|Move Files|Search Files|File Upload)"
 default_floating = true
+default_size = [1600, 900]
+
+[[window_rule]]
+match.title = "^notificationtoasts_.+_desktop"
+default_position = { x = 0, y = 0, anchor = "bottom_right" }
+default_focused = false
+default_pinned = true
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.Noctalia$"
 default_size = [1020, 900]
+default_floating = true
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.UmbrielSharePicker$"
@@ -17,12 +28,11 @@ default_size = [800, 600]
 match.title = "^(Picture-in-Picture|Picture in picture)$"
 default_floating = true
 default_position = { x = 20, y = 20, anchor = "bottom_right" }
+default_size = [320, 180]
 
 [[window_rule]]
-match.title = "^notificationtoasts_.+_desktop"
-default_position = { x = 0, y = 0, anchor = "bottom_right" }
-default_focused = false
-default_pinned = true
+match.is_focused = false
+opacity = 0.8
 
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"

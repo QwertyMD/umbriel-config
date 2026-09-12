@@ -6,5 +6,5 @@ files = [
   "animation.toml",
   "rules.toml",
   "keybinds.toml",
-  "colors.toml",
+  "noctalia.toml",
 ]

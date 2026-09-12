@@ -7,7 +7,7 @@ width_presets = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
 
 [layout.scrolling]
 default_width_fraction = 0.9
-center_focused = true
+center_focused = "always"
 
 [appearance]
 border_width = 1

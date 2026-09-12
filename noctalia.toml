@@ -1,5 +1,5 @@
 [colors]
-background = "#1f1f1fF0"
+background = "#1f1f1fFF"
 text_primary = "#e2e2e2FF"
 text_muted = "#c6c6c6FF"
 accent_primary = "#ffffffFF"
@@ -18,3 +18,5 @@ outer = "#131313FF"
 
 [colors.overview]
 background_tint = "#13131388"
+badge = "#ffffffFF"
+workspace_background = "#131313FF"
