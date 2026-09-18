@@ -17,9 +17,7 @@
 "Mod+W" = { action = "spawn:noctalia msg panel-toggle wallpaper", repeat = false }
 
 # Noctalia Plugins
-"Mod+C" = { action = "spawn:noctalia msg panel-toggle yocraft/qrcode:panel", repeat = false }
 "Mod+S" = { action = "spawn:noctalia msg panel-toggle alexander/screen-toolkit:panel", repeat = false }
-"Mod+M" = { action = "spawn:noctalia msg panel-toggle elijaharch/wl-screen-mirror:controls", repeat = false }
 
 # Noctalia Fn/Media Keys
 "XF86AudioRaiseVolume" = { action = "spawn:noctalia msg volume-up", allow_when_locked = true, repeat = true }
@@ -59,10 +57,10 @@
 "Mod+Shift+WheelUp" = "column-move-left"
 "Mod+Shift+WheelDown" = "column-move-right"
 
-"Mod+Alt+Left" = "window-modify-width:-0.1"
-"Mod+Alt+Right" = "window-modify-width:0.1"
-"Mod+Alt+WheelUp" = "window-modify-width:-0.1"
-"Mod+Alt+WheelDown" = "window-modify-width:0.1"
+"Mod+Alt+Left" = "window-modify-primary-extent:-0.1"
+"Mod+Alt+Right" = "window-modify-primary-extent:0.1"
+"Mod+Alt+WheelUp" = "window-modify-primary-extent:-0.1"
+"Mod+Alt+WheelDown" = "window-modify-primary-extent:0.1"
 
 "Mod+Shift+Ctrl+Up" = "column-move-to-workspace-previous"
 "Mod+Shift+Ctrl+Down" = "column-move-to-workspace-next"
