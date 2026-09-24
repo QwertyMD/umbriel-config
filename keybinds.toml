@@ -42,8 +42,8 @@
 "Mod+Right" = "window-focus-right"
 "Mod+Up" = "window-focus-up"
 "Mod+Down" = "window-focus-down"
-"Mod+WheelUp" = "window-focus-left"
-"Mod+WheelDown" = "window-focus-right"
+"Mod+WheelUp" = "window-focus-up"
+"Mod+WheelDown" = "window-focus-down"
 
 "Mod+Ctrl+Up" = "workspace-previous"
 "Mod+Ctrl+Down" = "workspace-next"
@@ -54,8 +54,8 @@
 "Mod+Shift+Right" = "column-move-right"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Down" = "window-move-down"
-"Mod+Shift+WheelUp" = "column-move-left"
-"Mod+Shift+WheelDown" = "column-move-right"
+"Mod+Shift+WheelUp" = "window-move-up"
+"Mod+Shift+WheelDown" = "window-move-down"
 
 "Mod+Alt+Left" = "window-modify-primary-extent:-0.1"
 "Mod+Alt+Right" = "window-modify-primary-extent:0.1"
