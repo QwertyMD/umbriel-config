@@ -1,11 +1,44 @@
+[include]
+files = [
+  "shaders/community/animation/water-conjure/effect.toml",
+  "shaders/community/animation/water-splash/effect.toml",
+  "shaders/community/animation/wobbly-lifecycle/effect.toml",
+  "shaders/community/animation/wobbly-move/effect.toml",
+  
+  "shaders/community/border/accent-pulse/effect.toml",
+  "shaders/community/border/fuse/effect.toml",
+  
+  "shaders/community/cursor/orbiting-hearts/effect.toml",
+  "shaders/community/cursor/seeing-stars/effect.toml",
+  "shaders/community/cursor/solar-system/effect.toml",
+  "shaders/community/cursor/spotlight/effect.toml",
+  
+  "shaders/community/screen/vignette/effect.toml",
+  
+  "shaders/community/window/autumn-leaves/effect.toml",
+  "shaders/community/window/crt/effect.toml",
+  "shaders/community/window/rainfall/effect.toml",
+  "shaders/community/window/ripple-drops/effect.toml",
+  "shaders/community/window/snowfall/effect.toml",
+]
+
+[effects]
+border = "fuse"
+# window = "window.snowfall"
+# screen = "vignette"
+# cursor = "cursor.spotlight"
+
 [animation.windows_in]
-# shader = "/usr/share/umbriel/shaders/reveal.glsl"
-shader = "shaders/holes-in.glsl"
+effect = "wobbly-lifecycle"
+duration_ms = 500
+curve = "linear"
 
 [animation.windows_out]
-# shader = "/usr/share/umbriel/shaders/reveal.glsl"
-shader = "shaders/holes-out.glsl"
+effect = "wobbly-lifecycle"
+duration_ms = 500
+curve = "linear"
 
 [animation.windows_move]
-# shader = "/usr/share/umbriel/shaders/squash.glsl"
-shader = "shaders/holes-in.glsl"
+effect = "wobbly-move"
+duration_ms = 500
+curve = "linear"
