@@ -12,11 +12,14 @@ backdrop = "#4e453eFF"
 [colors.border]
 focused = "#dcc2aaFF"
 unfocused = "#4e453eFF"
-scratchpad_focused = "#c8c8adFF"
-scratchpad_unfocused = "#6c6d56FF"
 outer = "#151311FF"
 
 [colors.overview]
 background_tint = "#15131188"
 badge = "#dcc2aaFF"
 workspace_background = "#151311FF"
+
+[[window_rule]]
+match.is_scratchpad = true
+border_color_focused = "#c8c8adFF"
+border_color_unfocused = "#6c6d56FF"

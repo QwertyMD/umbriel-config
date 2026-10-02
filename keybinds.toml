@@ -57,8 +57,8 @@
 "Mod+Shift+WheelUp" = "window-move-up"
 "Mod+Shift+WheelDown" = "window-move-down"
 
-"Mod+Alt+Left" = "window-modify-primary-extent:-0.1"
-"Mod+Alt+Right" = "window-modify-primary-extent:0.1"
+"Mod+Alt+Up" = "window-modify-primary-extent:-0.1"
+"Mod+Alt+Down" = "window-modify-primary-extent:0.1"
 "Mod+Alt+WheelUp" = "window-modify-primary-extent:-0.1"
 "Mod+Alt+WheelDown" = "window-modify-primary-extent:0.1"
 
