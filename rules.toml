@@ -1,10 +1,10 @@
-[[window_rule]]
-match.is_focused = true
-border_width = 4
+# [[window_rule]]
+# match.is_focused = true
+# border_width = 4
 
 [[window_rule]]
 blur = true
-blur_optimized = false
+blur_optimized = true
 opacity = 0.9
 
 [[window_rule]]
@@ -33,10 +33,6 @@ match.title = "^(Picture-in-Picture|Picture in picture)$"
 default_floating = true
 default_position = { x = 20, y = 20, anchor = "bottom_right" }
 default_floating_size_px = { width = 320, height = 180 }
-
-[[window_rule]]
-match.is_focused = false
-opacity = 0.8
 
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"

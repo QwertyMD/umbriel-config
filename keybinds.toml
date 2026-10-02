@@ -35,7 +35,7 @@
 # Apps
 "Mod+Return" = { action = "spawn:kitty", repeat = false }
 "Mod+E" = { action = "spawn:nemo", repeat = false }
-"Shift+Ctrl+Escape" = { action = "spawn:kitty btop", repeat = false }
+"Ctrl+Shift+Escape" = { action = "spawn:kitty btop", repeat = false }
 
 # Window management
 "Mod+Left" = "window-focus-left"
