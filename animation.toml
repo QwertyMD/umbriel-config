@@ -1,6 +1,6 @@
 [include]
 files = [
-  "shaders/community/animation/wobbly-lifecycle/effect.toml",
+  "shaders/community/animation/shattered-glass/effect.toml",
   "shaders/community/animation/wobbly-move/effect.toml",
   "shaders/community/animation/workspace-transation-vhs-ripple/effect.toml",
 
@@ -11,12 +11,12 @@ files = [
 # border = "fuse"
 
 [animation.windows_in]
-effect = "wobbly-lifecycle"
+effect = "shattered-glass"
 duration_ms = 500
 curve = "linear"
 
 [animation.windows_out]
-effect = "wobbly-lifecycle"
+effect = "shattered-glass"
 duration_ms = 500
 curve = "linear"
 
@@ -29,4 +29,3 @@ curve = "easeout"
 effect = "workspace-transation-vhs-ripple"
 duration_ms = 500
 curve = "easeout"
-

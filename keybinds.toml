@@ -18,6 +18,7 @@
 
 # Noctalia Plugins
 "Mod+S" = { action = "spawn:noctalia msg panel-toggle alexander/screen-toolkit:panel", repeat = false }
+"Mod+M" = { action = "spawn:noctalia msg panel-toggle elijaharch/wl-screen-mirror:controls", repeat = false }
 
 # Noctalia Fn/Media Keys
 "XF86AudioRaiseVolume" = { action = "spawn:noctalia msg volume-up", allow_when_locked = true, repeat = true }
@@ -42,8 +43,8 @@
 "Mod+Right" = "window-focus-right"
 "Mod+Up" = "window-focus-up"
 "Mod+Down" = "window-focus-down"
-"Mod+WheelUp" = "window-focus-up"
-"Mod+WheelDown" = "window-focus-down"
+"Mod+WheelUp" = "window-focus-left"
+"Mod+WheelDown" = "window-focus-right"
 
 "Mod+Ctrl+Up" = "workspace-previous"
 "Mod+Ctrl+Down" = "workspace-next"
@@ -54,11 +55,11 @@
 "Mod+Shift+Right" = "column-move-right"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Down" = "window-move-down"
-"Mod+Shift+WheelUp" = "window-move-up"
-"Mod+Shift+WheelDown" = "window-move-down"
+"Mod+Shift+WheelUp" = "column-move-left"
+"Mod+Shift+WheelDown" = "column-move-right"
 
-"Mod+Alt+Up" = "window-modify-primary-extent:-0.1"
-"Mod+Alt+Down" = "window-modify-primary-extent:0.1"
+"Mod+Alt+Left" = "window-modify-primary-extent:-0.1"
+"Mod+Alt+Right" = "window-modify-primary-extent:0.1"
 "Mod+Alt+WheelUp" = "window-modify-primary-extent:-0.1"
 "Mod+Alt+WheelDown" = "window-modify-primary-extent:0.1"
 

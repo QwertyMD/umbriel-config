@@ -1,24 +1,21 @@
 [output.eDP-1]
 mode = "1920x1080@144"
 position = [0, 0]
-scale = 1.05
-workspace_axis = "horizontal"
-# vrr = "always"
 
 [layout]
 extent_presets = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
 
 [layout.scrolling]
 center_focused = "always"
-default_extent_fraction = 1.0
+default_extent_fraction = 0.9
 
 [appearance]
 border_width = 1
 outer_border_width = 1
 corner_radius = 12
+drag_opacity = 0.9
 
 [appearance.blur]
-optimized = false
 passes = 2
 radius = 4
 
@@ -49,6 +46,7 @@ follows_mouse = true
 
 [overview]
 zoom = 0.5
+background_blur = false
 
 [hot_corners.top_left]
 enabled = true
