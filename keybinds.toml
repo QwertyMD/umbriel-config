@@ -1,6 +1,8 @@
 [keybinds]
 # Extra
 "Mod+Q" = { action = "window-close", repeat = false }
+"Mod+O" = { action = "spawn:~/.config/umbriel/scripts/opacity.fish", repeat = false }
+"Mod+A" = { action = "spawn:~/.config/umbriel/scripts/animation.fish", repeat = false }
 
 # Noctalia Core
 "Mod+Shift+S" = { action = "spawn:noctalia msg screenshot-region", repeat = false }

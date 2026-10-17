@@ -46,7 +46,6 @@ follows_mouse = true
 
 [overview]
 zoom = 0.5
-background_blur = false
 
 [hot_corners.top_left]
 enabled = true

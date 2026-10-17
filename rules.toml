@@ -3,9 +3,9 @@
 # border_width = 4
 
 [[window_rule]]
-blur = false
+blur = true
 blur_optimized = true
-opacity = 0.9
+# opacity = 0.9
 
 [[window_rule]]
 match.title = "^(Open File|Select|Choose a wallpaper|Open Folder|Save As|Library|Choose Where to Download|File Operation Progress|Rename|Copy Files|Move Files|Search Files|File Upload)"
@@ -36,7 +36,7 @@ default_floating_size_px = { width = 320, height = 180 }
 
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
-blur = false
+blur = true
 blur_ignore_alpha = 0.5
 blur_popups = true
 blur_optimized = false

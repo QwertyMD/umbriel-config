@@ -1,3 +1,6 @@
+[animation]
+enabled = false
+
 [include]
 files = [
   "shaders/community/animation/shattered-glass/effect.toml",
@@ -5,10 +8,13 @@ files = [
   "shaders/community/animation/workspace-transation-vhs-ripple/effect.toml",
 
   "shaders/community/border/fuse/effect.toml",
+
+  "shaders/community/cursor/train-tracks/effect.toml",
 ]
 
 [effects]
 # border = "fuse"
+cursor = "cursor.train-tracks"
 
 [animation.windows_in]
 effect = "shattered-glass"
