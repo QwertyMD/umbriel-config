@@ -1,6 +1,0 @@
-shaders/community/LICENSES/
-shaders/community/tools/
-shaders/community/.git/
-shaders/community/**/*.md
-shaders/community/**/config.toml
-shaders/community/**/preview.*
