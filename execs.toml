@@ -4,7 +4,4 @@ autostart = [
   "gnome-keyring-daemon --start --components=secrets",
   "/usr/lib/xdg-desktop-portal -r",
 ]
-xwayland = true
 show_cheatsheet = false
-focus_on_activate = false
-honor_restored_maximize = false
