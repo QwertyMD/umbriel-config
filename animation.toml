@@ -10,11 +10,14 @@ files = [
   "shaders/community/border/fuse/effect.toml",
 
   "shaders/community/cursor/train-tracks/effect.toml",
+  
+  "shaders/community/window/crt/effect.toml",
 ]
 
 [effects]
 # border = "fuse"
 cursor = "cursor.train-tracks"
+# window = "window.crt"
 
 [animation.windows_in]
 effect = "shattered-glass"

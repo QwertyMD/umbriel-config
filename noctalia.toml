@@ -19,6 +19,25 @@ background_tint = "#15131188"
 badge = "#dcc2aaFF"
 workspace_background = "#151311FF"
 
+[colors.tab_bar]
+background = "#211f1dFF"
+text = "#d1c4baFF"
+active = "#dcc2aaFF"
+active_text = "#3d2d1dFF"
+active_unfocused = "#4e453eFF"
+active_unfocused_text = "#e8e1deFF"
+urgent = "#ffb4abFF"
+urgent_text = "#690005FF"
+
+[colors.title_bar]
+background = "#211f1dFF"
+background_unfocused = "#151311FF"
+text = "#e8e1deFF"
+text_unfocused = "#d1c4baFF"
+close = "#ffb4abFF"
+maximize = "#dcc2aaFF"
+minimize = "#d2c4b8FF"
+
 [[window_rule]]
 match.is_scratchpad = true
 border_color_focused = "#c8c8adFF"

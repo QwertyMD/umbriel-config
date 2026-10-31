@@ -1,55 +1,55 @@
 [keybinds]
 # Extra
 "Mod+Q" = { action = "window-close", repeat = false }
-"Mod+O" = { action = "spawn:~/.config/umbriel/scripts/opacity.fish", repeat = false }
-"Mod+A" = { action = "spawn:~/.config/umbriel/scripts/animation.fish", repeat = false }
+"Mod+O" = { action = "spawn ~/.config/umbriel/scripts/opacity.fish", repeat = false }
+"Mod+A" = { action = "spawn ~/.config/umbriel/scripts/animation.fish", repeat = false }
 
 # Noctalia Core
-"Mod+Shift+S" = { action = "spawn:noctalia msg screenshot-region", repeat = false }
-"Mod+Space" = { action = "spawn:noctalia msg panel-toggle launcher", repeat = false }
-"Mod+D" = { action = "spawn:noctalia msg panel-toggle control-center", repeat = false }
-"Mod+I" = { action = "spawn:noctalia msg settings-toggle", repeat = false }
-"Mod+Period" = { action = "spawn:noctalia msg panel-toggle launcher /emo", repeat = false }
-"Ctrl+Alt+Delete" = { action = "spawn:noctalia msg panel-toggle session", repeat = false }
-"Mod+L" = { action = "spawn:noctalia msg session lock", repeat = false }
-"Mod+Shift+L" = { action = "spawn:noctalia msg session lock-and-suspend", repeat = false }
-"Mod+B" = { action = "spawn:noctalia msg bar-toggle", repeat = false }
-"Mod+N" = { action = "spawn:noctalia msg panel-toggle control-center notifications", repeat = false }
-"Mod+V" = { action = "spawn:noctalia msg panel-toggle clipboard", repeat = false }
-"Mod+W" = { action = "spawn:noctalia msg panel-toggle wallpaper", repeat = false }
+"Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+D" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+I" = { action = "spawn noctalia msg settings-toggle", repeat = false }
+"Mod+Period" = { action = "spawn noctalia msg panel-toggle launcher /emo", repeat = false }
+"Ctrl+Alt+Delete" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+"Mod+L" = { action = "spawn noctalia msg session lock", repeat = false }
+"Mod+Shift+L" = { action = "spawn noctalia msg session lock-and-suspend", repeat = false }
+"Mod+B" = { action = "spawn noctalia msg bar-toggle", repeat = false }
+"Mod+N" = { action = "spawn noctalia msg panel-toggle control-center notifications", repeat = false }
+"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
+"Mod+W" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
 
 # Noctalia Plugins
-"Mod+S" = { action = "spawn:noctalia msg panel-toggle alexander/screen-toolkit:panel", repeat = false }
-"Mod+M" = { action = "spawn:noctalia msg panel-toggle elijaharch/wl-screen-mirror:controls", repeat = false }
+"Mod+S" = { action = "spawn noctalia msg panel-toggle alexander/screen-toolkit:panel", repeat = false }
+"Mod+M" = { action = "spawn noctalia msg panel-toggle elijaharch/wl-screen-mirror:controls", repeat = false }
 
 # Noctalia Fn/Media Keys
-"XF86AudioRaiseVolume" = { action = "spawn:noctalia msg volume-up", allow_when_locked = true, repeat = true }
-"XF86AudioLowerVolume" = { action = "spawn:noctalia msg volume-down", allow_when_locked = true, repeat = true }
-"XF86AudioMute" = { action = "spawn:noctalia msg volume-mute", allow_when_locked = true, repeat = false }
-"XF86AudioMicMute" = { action = "spawn:noctalia msg mic-mute", allow_when_locked = true, repeat = false }
-"XF86MonBrightnessUp" = { action = "spawn:noctalia msg brightness-up", allow_when_locked = true, repeat = true }
-"XF86MonBrightnessDown" = { action = "spawn:noctalia msg brightness-down", allow_when_locked = true, repeat = true }
-"Home" = { action = "spawn:noctalia msg media playPause", allow_when_locked = true, repeat = false }
-"End" = { action = "spawn:noctalia msg media stop", allow_when_locked = true, repeat = false }
-"Prior" = { action = "spawn:noctalia msg media previous", allow_when_locked = true, repeat = false }
-"Next" = { action = "spawn:noctalia msg media next", allow_when_locked = true, repeat = false }
-"Mod+P" = { action = "spawn:noctalia msg panel-toggle control-center media", allow_when_locked = true, repeat = false }
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true, repeat = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true, repeat = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute" = { action = "spawn noctalia msg mic-mute", allow_when_locked = true, repeat = false }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true, repeat = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true, repeat = true }
+"Home" = { action = "spawn noctalia msg media playPause", allow_when_locked = true, repeat = false }
+"End" = { action = "spawn noctalia msg media stop", allow_when_locked = true, repeat = false }
+"Prior" = { action = "spawn noctalia msg media previous", allow_when_locked = true, repeat = false }
+"Next" = { action = "spawn noctalia msg media next", allow_when_locked = true, repeat = false }
+"Mod+P" = { action = "spawn noctalia msg panel-toggle control-center media", allow_when_locked = true, repeat = false }
 
 # Apps
-"Mod+Return" = { action = "spawn:kitty", repeat = false }
-"Mod+E" = { action = "spawn:nemo", repeat = false }
-"Ctrl+Shift+Escape" = { action = "spawn:kitty btop", repeat = false }
+"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+E" = { action = "spawn nemo", repeat = false }
+"Ctrl+Shift+Escape" = { action = "spawn kitty btop", repeat = false }
 
 # Window management
 "Mod+Left" = "window-focus-left"
 "Mod+Right" = "window-focus-right"
 "Mod+Up" = "window-focus-up"
 "Mod+Down" = "window-focus-down"
-"Mod+WheelUp" = "window-focus-left"
-"Mod+WheelDown" = "window-focus-right"
+"Mod+WheelUp" = "window-focus-up"
+"Mod+WheelDown" = "window-focus-down"
 
-"Mod+Ctrl+Up" = "workspace-previous"
-"Mod+Ctrl+Down" = "workspace-next"
+"Mod+Ctrl+Left" = "workspace-previous"
+"Mod+Ctrl+Right" = "workspace-next"
 "Mod+Ctrl+WheelUp" = "workspace-previous"
 "Mod+Ctrl+WheelDown" = "workspace-next"
 
@@ -57,16 +57,16 @@
 "Mod+Shift+Right" = "column-move-right"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Down" = "window-move-down"
-"Mod+Shift+WheelUp" = "column-move-left"
-"Mod+Shift+WheelDown" = "column-move-right"
+"Mod+Shift+WheelUp" = "window-move-up"
+"Mod+Shift+WheelDown" = "window-move-down"
 
-"Mod+Alt+Left" = "window-modify-primary-extent:-0.1"
-"Mod+Alt+Right" = "window-modify-primary-extent:0.1"
-"Mod+Alt+WheelUp" = "window-modify-primary-extent:-0.1"
-"Mod+Alt+WheelDown" = "window-modify-primary-extent:0.1"
+"Mod+Alt+Up" = "window-modify-primary-extent -0.1"
+"Mod+Alt+Down" = "window-modify-primary-extent 0.1"
+"Mod+Alt+WheelUp" = "window-modify-primary-extent -0.1"
+"Mod+Alt+WheelDown" = "window-modify-primary-extent 0.1"
 
-"Mod+Shift+Ctrl+Up" = "column-move-to-workspace-previous"
-"Mod+Shift+Ctrl+Down" = "column-move-to-workspace-next"
+"Mod+Shift+Ctrl+Left" = "column-move-to-workspace-previous"
+"Mod+Shift+Ctrl+Right" = "column-move-to-workspace-next"
 "Mod+Shift+Ctrl+WheelUp" = "column-move-to-workspace-previous"
 "Mod+Shift+Ctrl+WheelDown" = "column-move-to-workspace-next"
 

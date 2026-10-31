@@ -1,6 +1,7 @@
 [output.eDP-1]
 mode = "1920x1080@144"
 position = [0, 0]
+workspace_axis = "horizontal"
 
 [layout]
 extent_presets = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
@@ -8,6 +9,10 @@ extent_presets = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
 [layout.scrolling]
 center_focused = "always"
 default_extent_fraction = 0.9
+
+[layout.struts]
+left = 55
+right = 55
 
 [appearance]
 border_width = 1
