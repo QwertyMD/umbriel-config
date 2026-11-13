@@ -50,6 +50,8 @@
 
 "Mod+Ctrl+Left" = "workspace-previous"
 "Mod+Ctrl+Right" = "workspace-next"
+"Mod+Ctrl+Up" = "workspace-previous"
+"Mod+Ctrl+Down" = "workspace-next"
 "Mod+Ctrl+WheelUp" = "workspace-previous"
 "Mod+Ctrl+WheelDown" = "workspace-next"
 
@@ -60,6 +62,8 @@
 "Mod+Shift+WheelUp" = "window-move-up"
 "Mod+Shift+WheelDown" = "window-move-down"
 
+"Mod+Alt+Left" = "window-modify-primary-extent -0.1"
+"Mod+Alt+Right" = "window-modify-primary-extent 0.1"
 "Mod+Alt+Up" = "window-modify-primary-extent -0.1"
 "Mod+Alt+Down" = "window-modify-primary-extent 0.1"
 "Mod+Alt+WheelUp" = "window-modify-primary-extent -0.1"
@@ -67,6 +71,8 @@
 
 "Mod+Shift+Ctrl+Left" = "column-move-to-workspace-previous"
 "Mod+Shift+Ctrl+Right" = "column-move-to-workspace-next"
+"Mod+Shift+Ctrl+Up" = "column-move-to-workspace-previous"
+"Mod+Shift+Ctrl+Down" = "column-move-to-workspace-next"
 "Mod+Shift+Ctrl+WheelUp" = "column-move-to-workspace-previous"
 "Mod+Shift+Ctrl+WheelDown" = "column-move-to-workspace-next"
 
