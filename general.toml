@@ -25,7 +25,6 @@ passes = 2
 radius = 4
 
 [appearance.shadow]
-enabled = true
 offset_x = 0
 offset_y = 0
 

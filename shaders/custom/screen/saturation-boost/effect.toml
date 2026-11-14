@@ -1,0 +1,3 @@
+[effects.preset."saturation-boost"]
+kind = "screen"
+shader = "shader.glsl"

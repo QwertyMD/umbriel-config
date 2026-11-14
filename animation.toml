@@ -1,40 +1,45 @@
-[animation]
-enabled = false
-
 [include]
 files = [
-  "shaders/community/animation/shattered-glass/effect.toml",
-  "shaders/community/animation/wobbly-move/effect.toml",
-  "shaders/community/animation/workspace-transation-vhs-ripple/effect.toml",
-
-  "shaders/community/border/fuse/effect.toml",
-
-  "shaders/community/cursor/train-tracks/effect.toml",
-  
-  "shaders/community/window/crt/effect.toml",
+  "shaders/custom/animation/shatter-move/effect.toml",
+  "shaders/custom/animation/workspace-tilt-rotate/effect.toml",
+  "shaders/custom/animation/window-sweep/effect.toml",
+  "shaders/custom/animation/layer-scale/effect.toml",
+  "shaders/custom/screen/saturation-boost/effect.toml",
 ]
 
 [effects]
-# border = "fuse"
-cursor = "cursor.train-tracks"
-# window = "window.crt"
+# screen = "saturation-boost"
+
+[animation]
+# enabled = false
 
 [animation.windows_in]
-effect = "shattered-glass"
-duration_ms = 500
-curve = "linear"
+enabled = true
+effect = "window-sweep"
+duration_ms = 1000
+curve = "easeoutcubic"
 
 [animation.windows_out]
-effect = "shattered-glass"
-duration_ms = 500
-curve = "linear"
+enabled = true
+effect = "window-sweep"
+duration_ms = 1000
+curve = "easeoutcubic"
+
+[animation.layers]
+enabled = true
+effect = "layer-scale"
+duration_ms = 300
+curve = "easeoutcubic"
 
 [animation.windows_move]
-effect = "wobbly-move"
+enabled = true
+effect = "shatter-move"
 duration_ms = 500
 curve = "easeout"
 
 [animation.workspaces]
-effect = "workspace-transation-vhs-ripple"
+enabled = true
+style = "reveal"
+effect = "workspace-tilt-rotate"
 duration_ms = 500
-curve = "easeout"
+curve = "easeoutcubic"

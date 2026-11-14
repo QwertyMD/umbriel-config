@@ -3,6 +3,7 @@
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+O" = { action = "spawn ~/.config/umbriel/scripts/opacity.fish", repeat = false }
 "Mod+A" = { action = "spawn ~/.config/umbriel/scripts/animation.fish", repeat = false }
+"Mod+S" = { action = "spawn ~/.config/umbriel/scripts/saturation.fish", repeat = false }
 
 # Noctalia Core
 "Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region", repeat = false }
@@ -19,7 +20,7 @@
 "Mod+W" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
 
 # Noctalia Plugins
-"Mod+S" = { action = "spawn noctalia msg panel-toggle alexander/screen-toolkit:panel", repeat = false }
+"Mod+T" = { action = "spawn noctalia msg panel-toggle alexander/screen-toolkit:panel", repeat = false }
 "Mod+M" = { action = "spawn noctalia msg panel-toggle elijaharch/wl-screen-mirror:controls", repeat = false }
 
 # Noctalia Fn/Media Keys
@@ -41,6 +42,10 @@
 "Ctrl+Shift+Escape" = { action = "spawn kitty btop", repeat = false }
 
 # Window management
+"Mod+Tab" = { action = "overview-toggle", repeat=false }
+"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-floating", repeat = false }
+
 "Mod+Left" = "window-focus-left"
 "Mod+Right" = "window-focus-right"
 "Mod+Up" = "window-focus-up"
@@ -75,6 +80,3 @@
 "Mod+Shift+Ctrl+Down" = "column-move-to-workspace-next"
 "Mod+Shift+Ctrl+WheelUp" = "column-move-to-workspace-previous"
 "Mod+Shift+Ctrl+WheelDown" = "column-move-to-workspace-next"
-
-"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
-"Mod+Shift+F" = { action = "window-toggle-floating", repeat = false }

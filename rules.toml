@@ -1,7 +1,3 @@
-# [[window_rule]]
-# match.is_focused = true
-# border_width = 4
-
 [[window_rule]]
 blur = true
 blur_optimized = true
