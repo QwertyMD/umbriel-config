@@ -3,6 +3,8 @@ const float SCATTER = 50.0;
 const float CRACK = 4.0;
 const float CORNER_RADIUS = 4.0;
 const float STAGGER = 0.12;
+const float SPREAD = 0.3;
+const float KEEP = 0.5;
 const float BORDER_WIDTH = 1.0;
 const vec3 BORDER_COLOUR = vec3(1.0, 0.8, 0.55);
 const float BORDER_OPACITY = 0.6;
@@ -16,10 +18,22 @@ float rounded_box(vec2 p, vec2 half_size, float r) {
     return length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - r;
 }
 
+float ring_of(vec2 p, vec2 window_px) {
+    vec2 rel = abs(p - 0.5 * window_px) / (0.5 * KEEP * window_px);
+    return max(rel.x, rel.y);
+}
+
 vec2 tile_offset(vec2 cell, vec2 window_px, float p, out float amount) {
-    float phase = clamp((p - STAGGER * hash(cell + vec2(5.3))) / (1.0 - STAGGER), 0.0, 1.0);
+    vec2 centre_px = (cell + 0.5) * TILE;
+    float ring = ring_of(centre_px, window_px);
+    if (ring <= 1.0) {
+        amount = 0.0;
+        return vec2(0.0);
+    }
+    float outward = clamp((ring - 1.0) / (1.0 / KEEP - 1.0), 0.0, 1.0);
+    float phase = clamp((p - STAGGER * hash(cell + vec2(5.3)) - SPREAD * outward) / (1.0 - STAGGER - SPREAD), 0.0, 1.0);
     amount = sin(3.14159265 * phase);
-    vec2 from_centre = (cell + 0.5) * TILE - 0.5 * window_px;
+    vec2 from_centre = centre_px - 0.5 * window_px;
     float dist = max(length(from_centre), 1.0);
     float speed = 0.8 + 0.4 * hash(cell + vec2(1.9));
     return from_centre / dist * SCATTER * amount * speed;
@@ -41,6 +55,7 @@ vec4 animation(vec2 uv) {
             vec2 hi = (cell + 1.0) * TILE + off - inset;
             if (all(greaterThanEqual(px, lo)) && all(lessThan(px, hi))) {
                 vec4 content = umbriel_sample((px - off) / umbriel_size);
+                if (amount <= 0.0) return content;
                 float fade = smoothstep(0.0, 0.2, amount);
                 vec2 mid = 0.5 * (lo + hi);
                 float inside_px = -rounded_box(px - mid, 0.5 * (hi - lo), CORNER_RADIUS * fade);
