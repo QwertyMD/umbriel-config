@@ -10,11 +10,14 @@ const float FLY = 0.2;
 const float BREAK_CHANCE = 0.75;
 const float CORNER_RADIUS = 4.0;
 const float BORDER_WIDTH = 1.0;
-const vec3 BORDER_COLOUR = vec3(1.0, 0.8, 0.55);
 const float BORDER_OPACITY = 0.6;
 const float GLOW_WIDTH = 1.5;
 const float GLOW_STRENGTH = 0.5;
-const vec3 HOT = vec3(1.0, 0.45, 0.12);
+
+// Accent from [colors] (accent_primary) via palette = true; neutral white if absent.
+vec3 accent_colour() {
+    return umbriel_palette_count > 0 ? umbriel_palette_at(0.0).rgb : vec3(1.0);
+}
 
 float rounded_box(vec2 p, vec2 half_size, float r) {
     vec2 q = abs(p) - (half_size - r);
@@ -90,7 +93,7 @@ vec4 animation(vec2 uv) {
             float mask = smoothstep(-0.5, 0.5, inside_px);
             float border = (1.0 - smoothstep(BORDER_WIDTH - 0.5, BORDER_WIDTH + 0.5, inside_px)) * BORDER_OPACITY;
             vec4 shard = umbriel_sample(source / umbriel_size);
-            piece = (vec4(BORDER_COLOUR * border, border) + shard * (1.0 - border)) * mask;
+            piece = (vec4(accent_colour() * border, border) + shard * (1.0 - border)) * mask;
             break;
         }
     }
@@ -101,7 +104,7 @@ vec4 animation(vec2 uv) {
         float falloff = exp(-d * d);
         float core = falloff * falloff * falloff * falloff;
         float glow_alpha = GLOW_STRENGTH * falloff * env;
-        glow = vec4(mix(HOT, vec3(1.0), core) * glow_alpha, glow_alpha);
+        glow = vec4(mix(accent_colour(), vec3(1.0), core) * glow_alpha, glow_alpha);
     }
     vec4 content = whole + piece;
     return glow + content * (1.0 - glow.a);

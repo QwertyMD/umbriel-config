@@ -6,7 +6,11 @@ const float STAGGER = 0.12;
 const float SPREAD = 0.3;
 const float KEEP = 0.5;
 const float BORDER_WIDTH = 1.0;
-const vec3 BORDER_COLOUR = vec3(1.0, 0.8, 0.55);
+
+// Accent from [colors] (accent_primary) via palette = true; neutral white if absent.
+vec3 accent_colour() {
+    return umbriel_palette_count > 0 ? umbriel_palette_at(0.0).rgb : vec3(1.0);
+}
 const float BORDER_OPACITY = 0.6;
 
 float hash(vec2 p) {
@@ -62,7 +66,7 @@ vec4 animation(vec2 uv) {
                 float mask = smoothstep(-0.5, 0.5, inside_px);
                 float border = (1.0 - smoothstep(BORDER_WIDTH - 0.5, BORDER_WIDTH + 0.5, inside_px))
                     * BORDER_OPACITY * fade;
-                content.rgb = mix(content.rgb, BORDER_COLOUR * content.a, border);
+                content.rgb = mix(content.rgb, accent_colour() * content.a, border);
                 return content * mask;
             }
         }

@@ -23,6 +23,7 @@ drag_opacity = 0.9
 [appearance.blur]
 passes = 2
 radius = 4
+saturation = 1.2
 
 [appearance.shadow]
 offset_x = 0

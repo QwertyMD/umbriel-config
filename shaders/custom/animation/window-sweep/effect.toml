@@ -1,3 +1,4 @@
 [effects.preset."window-sweep"]
 kind = "animation"
 shader = "shader.glsl"
+palette = true

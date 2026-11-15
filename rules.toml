@@ -1,7 +1,7 @@
 [[window_rule]]
 blur = true
 blur_optimized = true
-# opacity = 0.9
+opacity = 0.9
 
 [[window_rule]]
 match.title = "^(Open File|Select|Choose a wallpaper|Open Folder|Save As|Library|Choose Where to Download|File Operation Progress|Rename|Copy Files|Move Files|Search Files|File Upload)"
