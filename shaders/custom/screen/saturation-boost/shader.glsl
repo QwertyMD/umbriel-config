@@ -1,4 +1,4 @@
-const float SATURATION = 1.2;
+const float SATURATION = 1.5;
 const vec3 LUMA = vec3(0.2126, 0.7152, 0.0722);
 
 vec4 screen(vec2 uv) {
