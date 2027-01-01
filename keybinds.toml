@@ -1,7 +1,8 @@
 [keybinds]
 # Extra
 "Mod+Q" = { action = "window-close", repeat = false }
-"Mod+T" = { action = "spawn noctalia msg panel-toggle qwerty/display-toolkit:panel", repeat = false }
+"Mod+G" = { action = "spawn noctalia msg panel-toggle qwerty/display-toolkit:panel", repeat = false }
+"Mod+T" = { action = "spawn noctalia msg panel-toggle fel/quill:panel", repeat = false }
 
 # Noctalia Core
 "Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region", repeat = false }
@@ -12,12 +13,13 @@
 "Ctrl+Alt+Delete" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Mod+L" = { action = "spawn noctalia msg session lock", repeat = false }
 "Mod+Shift+L" = { action = "spawn noctalia msg session lock-and-suspend", repeat = false }
-"Mod+B" = { action = "spawn sh -c 'noctalia msg bar-toggle && noctalia msg dock-toggle'", repeat = false }
+"Mod+B" = { action = "spawn noctalia msg bar-toggle", repeat = false }
 "Mod+N" = { action = "spawn noctalia msg panel-toggle control-center notifications", repeat = false }
 "Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
 "Mod+W" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
 
 # Noctalia Plugins
+"Mod+A" = { action = "spawn noctalia msg plugin qwerty/spirit-buddy:service all menu", repeat = false }
 "Mod+S" = { action = "spawn noctalia msg panel-toggle alexander/screen-toolkit:panel", repeat = false }
 "Mod+M" = { action = "spawn noctalia msg panel-toggle elijaharch/wl-screen-mirror:controls", repeat = false }
 
@@ -48,8 +50,8 @@
 "Mod+Right" = "window-focus-right"
 "Mod+Up" = "window-focus-up"
 "Mod+Down" = "window-focus-down"
-"Mod+WheelUp" = "window-focus-up"
-"Mod+WheelDown" = "window-focus-down"
+"Mod+WheelUp" = "window-focus-left"
+"Mod+WheelDown" = "window-focus-right"
 
 "Mod+Ctrl+Left" = "workspace-previous"
 "Mod+Ctrl+Right" = "workspace-next"
@@ -62,8 +64,8 @@
 "Mod+Shift+Right" = "column-move-right"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Down" = "window-move-down"
-"Mod+Shift+WheelUp" = "window-move-up"
-"Mod+Shift+WheelDown" = "window-move-down"
+"Mod+Shift+WheelUp" = "column-move-left"
+"Mod+Shift+WheelDown" = "column-move-right"
 
 "Mod+Alt+Left" = "window-modify-primary-extent -0.1"
 "Mod+Alt+Right" = "window-modify-primary-extent 0.1"
